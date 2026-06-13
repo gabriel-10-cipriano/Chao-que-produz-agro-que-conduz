@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuro do Agro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="tela-boas-vindas">
+        <div class="conteudo-boas-vindas">
+            <span class="emoji-boas-vindas">🚜🌱</span>
+            <h1>Bem-vindo ao Futuro do Agro</h1>
+            <p>Descubra como o equilíbrio entre produção e meio ambiente constrói um amanhã próspero.</p>
+            <button id="btn-entrar">INICIAR</button> 
+            
+            <p style="margin-top: 25px; font-weight: 600; letter-spacing: 1px; color: #dcfd8b;">
+                Desenvolvido por: Gabriel Vinicius Cipriano
+            </p>
+
+            <p class="tema-projeto">"Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente"</p>
+        </div>
+    </div>
+
+    <div id="conteudo-principal" class="esconder-tela">
+        <main>
+            <section id="secao-vantagens" class="vantagens-container">
+                <header>
+                    <h2>Painel Agro Sustentável</h2>
+                </header>
+                <h3>Vantagens e Relações do Agronegócio</h3>
+                <p class="instrucao-cards">Clique nos quadrados abaixo para revelar as informações:</p>
+                
+                <div class="grade-vantagens">
+                    <div class="card-vantagem" id="card-alimento">
+                        <div class="frente-card">
+                            <span class="emoji-card">🍎</span>
+                            <h4>Segurança Alimentar</h4>
+                        </div>
+                        <div class="verso-card">
+                            <p>O agronegócio moderno utiliza tecnologia de ponta para produzir alimentos em larga escala, gerando o abastecimento das cidades com eficiência e redução de desperdício.</p>
+                        </div>
+                    </div>
+
+                    <div class="card-vantagem" id="card-economia">
+                        <div class="frente-card">
+                            <span class="emoji-card">📈</span>
+                            <h4>Força Econômica</h4>
+                        </div>
+                        <div class="verso-card">
+                            <p>Representando uma fatia crucial do PIB nacional, o setor gera milhões de empregos diretos e indiretos, impulsionando o desenvolvimento técnico e a infraestrutura do interior do país.</p>
+                        </div>
+                    </div>
+
+                    <div class="card-vantagem" id="card-preservacao">
+                        <div class="frente-card">
+                            <span class="emoji-card">🌳</span>
+                            <h4>Preservação Ativa</h4>
+                        </div>
+                        <div class="verso-card">
+                            <p>Através do Código Florestal, os produtores são responsáveis por conservar Reservas Legais e Áreas de Preservação Permanente (APPs), mantendo a biodiversidade ao lado das lavouras.</p>
+                        </div>
+                    </div>
+
+                    <div class="card-vantagem" id="card-tecnologia">
+                        <div class="frente-card">
+                            <span class="emoji-card">🚜</span>
+                            <h4>Tecnologia Verde</h4>
+                        </div>
+                        <div class="verso-card">
+                            <p>O uso de drones, sensores de solo e plantio direto reduz drasticamente o consumo de água, combustíveis e defensivos, mostrando que produzir mais não exige desmatar mais.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mensagem-equilibrio">
+                    <p>💡 <strong>O Grande Equilíbrio:</strong> O agro e o meio ambiente não são rivais. Sem solos ricos, polinizadores e chuvas reguladas pelas florestas, a agricultura não sobrevive. Proteger a natureza é garantir a segurança do futuro da produção.</p>
+                </div>
+
+                <div class="acoes">
+                    <button type="button" id="btn-vantagens-voltar" class="btn-voltar">⮌ Voltar</button>
+                    <button type="button" id="btn-proximo" class="btn-navegacao">Ir para o Quiz ➔</button>
+                </div>
+            </section>
+
+            <section id="secao-quiz" class="esconder-tela">
+                <header>
+                    <h2>Quiz: AgroConsciente</h2>
+                    <p>Avalie sua percepção sobre a integração entre a produção no campo e as práticas sustentáveis vigentes.</p>
+                </header>
+                <form id="formulario-quiz">
+                    <div class="bloco-pergunta">
+                        <p class="enunciado">1. Qual prática agrícola ajuda a fixar nutrientes no solo naturalmente sem a dependência exclusiva de adubos químicos?</p>
+                        <label class="opcao-resposta"><input type="radio" name="q1" value="A"> A) Queimada controlada sazonal.</label>
+                        <label class="opcao-resposta"><input type="radio" name="q1" value="B"> B) Rotação de culturas com leguminosas.</label>
+                        <label class="opcao-resposta"><input type="radio" name="q1" value="C"> C) Monocultura contínua da mesma espécie.</label>
+                    </div>
+
+                    <div class="bloco-pergunta">
+                        <p class="enunciado">2. De que forma os drones e sensores auxiliam na preservação ambiental dentro das fazendas?</p>
+                        <label class="opcao-resposta"><input type="radio" name="q2" value="A"> A) Aplicando insumos e água apenas nos pontos exatos que necessitam, evitando desperdícios.</label>
+                        <label class="opcao-resposta"><input type="radio" name="q2" value="B"> B) Substituindo completamente a necessidade de manter matas nativas na propriedade.</label>
+                        <label class="opcao-resposta"><input type="radio" name="q2" value="C"> C) Apenas monitorando invasões sem impacto ecológico prático.</label>
+                    </div>
+
+                    <div class="bloco-pergunta">
+                        <p class="enunciado">3. O que define o concept de "Integração Lavoura-Pecuária-Floresta" (ILPF)?</p>
+                        <label class="opcao-resposta"><input type="radio" name="q3" value="A"> A) Cultivar diferentes sistemas na mesma área, otimizando o solo e capturando carbono.</label>
+                        <label class="opcao-resposta"><input type="radio" name="q3" value="B"> B) Isolar a floresta completamente da atividade produtiva em estados diferentes.</label>
+                        <label class="opcao-resposta"><input type="radio" name="q3" value="C"> C) Priorizar apenas a pecuária extensiva com alto desmatamento.</label>
+                    </div>
+
+                    <div class="bloco-pergunta">
+                        <p class="enunciado">4. Por que a preservação de nascentes e matas ciliares é vital para o próprio produtor rural?</p>
+                        <label class="opcao-resposta"><input type="radio" name="q4" value="A"> A) Because garante subsídios governamentais automáticos e em dinheiro a todos.</label>
+                        <label class="opcao-resposta"><input type="radio" name="q4" value="B"> B) Porque assegura a regularidade do ciclo de chuvas e a disponibilidade estável de água para as lavouras.</label>
+                        <label class="opcao-resposta"><input type="radio" name="q4" value="C"> C) Não traz vantagens diretas, sendo apenas um cumprimento burocrático de regras.</label>
+                    </div>
+
+                    <div class="centralizar-botao">
+                        <button type="button" id="btn-enviar-quiz">Enviar Respostas</button>
+                    </div>
+                </form>
+
+                <div id="resultado-quiz" class="esconder-tela"></div>
+
+                <div class="acoes">
+                    <button type="button" id="btn-quiz-voltar" class="btn-voltar">⮌ Voltar</button>
+                    <button type="button" id="btn-quiz-proximo" class="btn-navegacao esconder-tela">Importância do Plantio ➔</button>
+                </div>
+            </section>
+
+            <section id="secao-importancia-plantacao" class="esconder-tela">
+                <header>
+                    <h2>A Importância do Plantio Correto</h2>
+                </header>
+                <div class="conteudo-importancia">
+                    <div class="bloco-info-plantacao">
+                        <div class="item-importancia">
+                            <span class="emoji-grande">🌱</span>
+                            <div>
+                                <h4>Escolha de Sementes Certificadas</h4>
+                                <p>Garante lavouras mais resistentes a variações climáticas, diminuindo drasticamente a necessidade do uso excessivo de insumos externos.</p>
+                            </div>
+                        </div>
+                        <div class="item-importancia">
+                            <span class="emoji-grande">🚜</span>
+                            <div>
+                                <h4>Plantio Direto na Palha</h4>
+                                <p>Consiste em não arar o solo antes de semear, mantendo a matéria orgânica antiga, o que evita erosões provocadas pelo vento e pela chuva forte.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="acoes">
+                    <button type="button" id="btn-importancia-voltar" class="btn-voltar">⮌ Voltar</button>
+                    <button type="button" id="btn-importancia-proximo" class="btn-navegacao">Ir para o Jogo do Plantio ➔</button>
+                </div>
+            </section>
+
+            <section id="secao-jogo-plantacao" class="esconder-tela">
+                <header>
+                    <h2>Cultivo Contra o Tempo</h2>
+                    <p style="text-align: center; color: #666; margin-top: -10px; margin-bottom: 15px; font-style: italic;">
+                        clique nas sementes para ajudar plantá-las
+                    </p>
+                </header>
+                <div class="placar-jogo">
+                    <div>Tempo: <span id="tempo-jogo">20</span>s</div>
+                    <div>Pontos: <span id="pontos-jogo">0</span></div>
+                </div>
+                <div class="campo-interativo" id="campo-jogo">
+                    <div id="overlay-inicio-jogo">
+                        <button type="button" id="btn-comecar-jogo">Iniciar Plantio!</button>
+                    </div>
+                </div>
+                <div id="resultado-final-jogo" class="esconder-tela"></div>
+                <div class="acoes">
+                    <button type="button" id="btn-plantacao-voltar" class="btn-voltar">⮌ Voltar</button>
+                    <button type="button" id="btn-jogo-plantacao-proximo" class="btn-navegacao esconder-tela">Cuidados com a Lavoura ➔</button>
+                </div>
+            </section>
+
+            <section id="secao-cuidados-lavoura" class="esconder-tela">
+                <header>
+                    <h2>Os Cuidados com as Lavouras</h2>
+                </header>
+                <div class="conteudo-importancia">
+                    <div class="item-importancia">
+                        <span class="emoji-grande">🐞</span>
+                        <div>
+                            <h4>Manejo Integrado de Pragas (MIP)</h4>
+                            <p>Usa predadores naturais (insetos benéficos) para combater os insetos nocivos, reduzindo a aplicação de produtos químicos industriais.</p>
+                        </div>
+                    </div>
+                    <div class="item-importancia">
+                        <span class="emoji-grande">🌾</span>
+                        <div>
+                            <h4>Monitoramento Nutricional</h4>
+                            <p>Análises frequentes das folhas e do solo mostram exatamente as deficiências da planta, evitando a fertilização excessiva.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="acoes">
+                    <button type="button" id="btn-cuidados-voltar" class="btn-voltar">⮌ Voltar</button>
+                    <button type="button" id="btn-cuidados-proximo" class="btn-navegacao">Proteger a Plantação ➔</button>
+                </div>
+            </section>
+
+            <section id="secao-jogo-pragas" class="esconder-tela">
+                <header>
+                    <h2>Manejo Biológico: Defenda o Broto</h2>
+                    <p>Pragas estão surgindo pelas bordas! Clique rapidamente nelas antes que alcancem o broto central.</p>
+                </header>
+                <div class="placar-jogo">
+                    <div>Tempo: <span id="tempo-pragas">20</span>s</div>
+                    <div>Pragas Eliminadas: <span id="pontos-pragas">0</span></div>
+                </div>
+                <div class="campo-defesa" id="campo-pragas">
+                    <div id="semente-central">🌱</div>
+                    <div id="overlay-inicio-pragas">
+                        <button type="button" id="btn-comecar-pragas">Iniciar Manejo!</button>
+                    </div>
+                </div>
+                <div id="resultado-final-pragas" class="esconder-tela"></div>
+                <div class="acoes">
+                    <button type="button" id="btn-pragas-voltar" class="btn-voltar">⮌ Voltar</button>
+                    <button type="button" id="btn-jogo-pragas-proximo" class="btn-navegacao esconder-tela">Importância da Colheita ➔</button>
+                </div>
+            </section>
+
+            <section id="secao-importancia-colheita" class="esconder-tela">
+                <header>
+                    <h2>A Importância de uma Colheita Eficiente</h2>
+                </header>
+                <div class="conteudo-importancia">
+                    <div class="item-importancia">
+                        <span class="emoji-grande">🚜</span>
+                        <div>
+                            <h4>Maquinários com Sensores de Umidade</h4>
+                            <p>Colheitadeiras de última geração medem o teor exato de água nos grãos em tempo real, evitando perdas por apodrecimento no armazenamento secundário.</p>
+                        </div>
+                    </div>
+                    <div class="item-importancia">
+                        <span class="emoji-grande">📦</span>
+                        <div>
+                            <h4>Logística Integrada e Silagem Correta</h4>
+                            <p>Armazenar a safra em estruturas climatizadas reduz drasticamente os desperdícios pós-colheita, garantindo comida de qualidade nas mesas urbanas.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="acoes">
+                    <button type="button" id="btn-importancia-colheita-voltar" class="btn-voltar">⮌ Voltar</button>
+                    <button type="button" id="btn-importancia-colheita-proximo" class="btn-navegacao">Ir para a Colheita do Trigo ➔</button>
+                </div>
+            </section>
+
+            <section id="secao-jogo-trigo" class="esconder-tela">
+                <header>
+                    <h3>Colheita Seletiva do Trigo</h3>
+                    <p>Clique apenas nos ramos maduros (🌾 dourados). Evite os verdes (🌱)!</p>
+                </header>
+                <div class="placar-jogo">
+                    <div class="item-placar">Tempo: <span id="tempo-trigo">20</span>s</div>
+                    <div class="item-placar">Sacas: <span id="pontos-trigo">0</span></div>
+                </div>
+                <div class="campo-trigo" id="campo-trigo">
+                    <div id="overlay-inicio-trigo">
+                        <button type="button" id="btn-comecar-trigo">Iniciar Colheita!</button>
+                    </div>
+                </div>
+                <div id="resultado-final-trigo" class="esconder-tela"></div>
+                <div class="acoes">
+                    <button type="button" id="btn-trigo-voltar" class="btn-voltar">⮌ Voltar</button>
+                    <button type="button" id="btn-trigo-proximo" class="btn-navegacao esconder-tela">Ver Conclusão ➔</button>
+                </div>
+            </section>
+
+            <section id="secao-conclusao" class="esconder-tela">
+                <header>
+                    <h2>Conclusão do Projeto</h2>
+                </header>
+                <div class="box-conclusao">
+                    <p>
+                        Este projeto mostrou a grande importância do agro para a sociedade, destacando seu papel na produção de alimentos, na geração de empregos e no desenvolvimento econômico. Também foi possível compreender como o trabalho no campo exige dedicação, planejamento e o uso responsável dos recursos naturais.
+                    </p>
+                    <p>
+                        Além disso, aprendemos sobre as etapas da produção agrícola, desde o plantio até a colheita, e a importância de fatores como a água, o solo e os cuidados com as lavouras. Dessa forma, concluímos que o agro é essencial para a vida de todos e que valorizar o trabalho dos produtores rurais contribui para um futuro mais sustentável e produtivo.
+                    </p>
+                </div>
+                <div class="acoes">
+                    <button type="button" id="btn-conclusao-voltar" class="btn-voltar">⮌ Voltar</button>
+                    <button type="button" id="btn-finalizar-projeto" class="btn-navegacao">🏁 Finalizar Tudo</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
